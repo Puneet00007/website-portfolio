@@ -1,0 +1,71 @@
+{
+  "profile": {
+    "name": "AuraOS Operator",
+    "bio": "Creative technologist designing AI-native products and spatial web experiences.",
+    "socials": {
+      "telegram": "@goodsforreal"
+    }
+  },
+  "apps": [
+    {
+      "id": "explorer",
+      "name": "Explorer.exe",
+      "desktopLabel": "Projects",
+      "icon": "🗂️"
+    },
+    {
+      "id": "terminal",
+      "name": "Terminal.sh",
+      "desktopLabel": "Terminal",
+      "icon": "💻"
+    },
+    {
+      "id": "library",
+      "name": "Library.app",
+      "desktopLabel": "Philosophy",
+      "icon": "📚"
+    },
+    {
+      "id": "skills",
+      "name": "Skill_Monitor.sys",
+      "desktopLabel": "Skills",
+      "icon": "📈"
+    },
+    {
+      "id": "certificates",
+      "name": "Certificates.vault",
+      "desktopLabel": "Certificates",
+      "icon": "🏆"
+    }
+  ],
+  "projects": [
+    {
+      "name": "AuraOS (AI-Native Kernel)",
+      "description": "A composable operating layer blending AI agents, workflow memory, and adaptive UI kernels.",
+      "stack": ["Next.js", "R3F", "AI Agents"]
+    },
+    {
+      "name": "Signal Atlas",
+      "description": "Data observability cockpit for market and social signals.",
+      "stack": ["TypeScript", "D3", "WebSockets"]
+    }
+  ],
+  "skills": [
+    { "name": "Three.js / R3F", "level": 92 },
+    { "name": "Next.js", "level": 95 },
+    { "name": "UI Systems", "level": 89 },
+    { "name": "AI Prototyping", "level": 90 }
+  ],
+  "certificates": [
+    { "name": "Advanced Frontend Systems", "issuer": "Meta UI Lab", "year": "2024" },
+    { "name": "Real-Time 3D Web", "issuer": "Three Academy", "year": "2023" }
+  ],
+  "philosophy": {
+    "authors": ["Machiavelli", "Kafka", "Plato"],
+    "insights": [
+      "Power without systems decays; systems without ethics destabilize.",
+      "Identity is negotiated between user intent and machine constraints.",
+      "Every interface is a republic of choices and consequences."
+    ]
+  }
+}
